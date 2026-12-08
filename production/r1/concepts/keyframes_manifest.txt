@@ -1,0 +1,12 @@
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/A_study/A_1_hook.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/A_study/A_2_transition.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/A_study/A_3_reveal.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/A_study/A_4_brand.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/B_columns/B_1_hook.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/B_columns/B_2_transition.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/B_columns/B_3_reveal.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/B_columns/B_4_brand.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/C_line/C_1_hook.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/C_line/C_2_transition.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/C_line/C_3_reveal.png
+/Users/himanshuthakur/Documents/poster-ig/production/r1/concepts/keyframes/C_line/C_4_brand.png

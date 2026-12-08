@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reproducible rendered frame sequences (3.2 GB total; regenerate via R1_engine.py / R1_film_engine.py)
+production/**/frames/
+
+# Oversized master MP4s (>100 MB GitHub file limit; regenerate from R1_film_engine.py + audio/master.wav)
+production/r1/film/R1_brand_anthem_FINAL.mp4
+production/r1/film/R1_brand_anthem_v2.mp4
